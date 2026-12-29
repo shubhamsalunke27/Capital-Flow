@@ -239,7 +239,7 @@ See the [`LICENSE`](LICENSE) file for details.
 
 **Shubham Salunke**
 
-GitHub: [@yash-phadtare](https://github.com/shubhamsalunke27)
+GitHub: [@shubham-salunke](https://github.com/shubhamsalunke27)
 
 ---
 
