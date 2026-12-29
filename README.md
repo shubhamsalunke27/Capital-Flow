@@ -237,9 +237,9 @@ See the [`LICENSE`](LICENSE) file for details.
 
 ## 👨‍💻 Author
 
-**Yash Phadtare**
+**Shubham Salunke**
 
-GitHub: [@yash-phadtare](https://github.com/yash-phadtare)
+GitHub: [@yash-phadtare](https://github.com/shubhamsalunke27)
 
 ---
 
